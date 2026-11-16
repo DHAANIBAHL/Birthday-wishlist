@@ -282,6 +282,7 @@ h1 {
 .welcome ol { display: grid; gap: .75rem; margin: 0 0 1.5rem; padding-left: 1.25rem; }
 .welcome li::marker { font-family: var(--font-mono); color: var(--accent); }
 .welcome-note { margin: 0 0 1.5rem; font-size: 1.05rem; }
+.disclaimer { display: block; margin-top: .35rem; font-size: .88rem; font-style: italic; color: var(--muted); }
 .welcome form { display: flex; }
 .welcome button {
   flex: 1;
