@@ -17,7 +17,6 @@ const WISHLIST = [
   { name: "Colors Queen Moon Star Glitter Eyeshadow Palette", note: "Shade 02. 6 shimmery glitter colours.", store: "Amazon", price: 261, link: "https://www.amazon.in/dp/B09TB1BL12", image: "https://m.media-amazon.com/images/I/81IZtzN+GtL._SL1500_.jpg" },
   { name: "Invisible Necklace Chain", note: "Gold tone with a green stone pendant.", store: "Meesho", price: 138, link: "https://www.meesho.com/s/p/fhmbtn", image: "images/meesho-1.jpg" },
   { name: "Green Lotus Kundan Invisible Necklace", note: "Gold plated, adjustable.", store: "Meesho", price: 148, link: "https://www.meesho.com/s/p/djfcr0", image: "images/meesho-2.jpg" },
-  { name: "Gold-Tone Heart Hoop Earrings", note: "Minimal heart-shaped hoops.", store: "Meesho", price: 152, link: "https://www.meesho.com/s/p/hl22b5", image: "images/meesho-5.jpg" },
   { name: "Boho Black Filigree Danglers", note: "Vintage oxidised finish.", store: "Meesho", price: 166, link: "https://www.meesho.com/s/p/hfae3x", image: "images/meesho-7.jpg" },
   { name: "Oxidised Elephant Earrings", note: "Oxidised silver with pearl beads. Set of 2.", store: "Meesho", price: 164, link: "https://www.meesho.com/s/p/99dci8", image: "images/meesho-8.jpg" },
   { name: "Cloud Rain Drop Earrings", note: "Light blue clouds with silver raindrops.", store: "Meesho", price: 159, link: "https://www.meesho.com/s/p/9y5bl4", image: "images/meesho-9.jpg" },
