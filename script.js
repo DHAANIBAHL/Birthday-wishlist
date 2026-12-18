@@ -22,6 +22,7 @@ const WISHLIST = [
   { name: "Boho Black Filigree Danglers", note: "Vintage oxidised finish.", store: "Meesho", price: 166, link: "https://www.meesho.com/jhumka-black-polish-for-girl-women/p/gky6z6", image: "images/meesho-7.jpg" },
   { name: "Oxidised Elephant Earrings", note: "Oxidised silver with pearl beads. Set of 2.", store: "Meesho", price: 176, link: "https://www.meesho.com/s/p/99dci8", image: "images/meesho-8.jpg" },
   { name: "Cloud Rain Drop Earrings", note: "Light blue clouds with silver raindrops.", store: "Meesho", price: 157, link: "https://www.meesho.com/s/p/9y5bl4", image: "images/meesho-9.jpg" },
+  { name: "Fortunera Fish Drop Earrings", note: "Gold-tone shell disc danglers with a blue evil eye. Anti-tarnish.", store: "Meesho", price: 481, link: "https://www.meesho.com/fortunera-anti-tarnish-fish-drop-earrings-for-women-girls-gold-tone-shell-disc-danglers-with-blue-evil-eye/p/jh0hb9", image: "images/meesho-10.jpg" },
   { name: "Wide Palazzo Pants", note: "Light blue chambray. Size 8XL-50.", store: "Zivakey", price: 1299, link: "https://zivakey.com/products/women-grey-solid-wide-palazzo-pants-wfpb?variant=45745711972421", image: "https://cdn.shopify.com/s/files/1/0760/9011/4117/files/chambray_pants_pocket_detail_1.webp?v=1789327498&width=600" },
 ];
 
